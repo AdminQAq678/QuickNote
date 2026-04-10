@@ -1,0 +1,124 @@
+{
+  "": {
+    "swift-dependencies": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/master.swiftdeps"
+  },
+  "/Users/lerp/Documents/projects/demos/QuickNote/Sources/QuickNote/AppDelegate.swift": {
+    "dependencies": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/AppDelegate.d",
+    "object": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/AppDelegate.swift.o",
+    "swiftmodule": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/AppDelegate~partial.swiftmodule",
+    "swift-dependencies": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/AppDelegate.swiftdeps",
+    "diagnostics": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/AppDelegate.dia"
+  },
+  "/Users/lerp/Documents/projects/demos/QuickNote/Sources/QuickNote/FloatingPanel.swift": {
+    "dependencies": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/FloatingPanel.d",
+    "object": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/FloatingPanel.swift.o",
+    "swiftmodule": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/FloatingPanel~partial.swiftmodule",
+    "swift-dependencies": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/FloatingPanel.swiftdeps",
+    "diagnostics": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/FloatingPanel.dia"
+  },
+  "/Users/lerp/Documents/projects/demos/QuickNote/Sources/QuickNote/Models/QuickNoteItem.swift": {
+    "dependencies": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/QuickNoteItem.d",
+    "object": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/QuickNoteItem.swift.o",
+    "swiftmodule": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/QuickNoteItem~partial.swiftmodule",
+    "swift-dependencies": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/QuickNoteItem.swiftdeps",
+    "diagnostics": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/QuickNoteItem.dia"
+  },
+  "/Users/lerp/Documents/projects/demos/QuickNote/Sources/QuickNote/Models/TaskItem.swift": {
+    "dependencies": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/TaskItem.d",
+    "object": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/TaskItem.swift.o",
+    "swiftmodule": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/TaskItem~partial.swiftmodule",
+    "swift-dependencies": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/TaskItem.swiftdeps",
+    "diagnostics": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/TaskItem.dia"
+  },
+  "/Users/lerp/Documents/projects/demos/QuickNote/Sources/QuickNote/Storage/AIService.swift": {
+    "dependencies": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/AIService.d",
+    "object": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/AIService.swift.o",
+    "swiftmodule": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/AIService~partial.swiftmodule",
+    "swift-dependencies": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/AIService.swiftdeps",
+    "diagnostics": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/AIService.dia"
+  },
+  "/Users/lerp/Documents/projects/demos/QuickNote/Sources/QuickNote/Storage/StorageManager.swift": {
+    "dependencies": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/StorageManager.d",
+    "object": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/StorageManager.swift.o",
+    "swiftmodule": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/StorageManager~partial.swiftmodule",
+    "swift-dependencies": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/StorageManager.swiftdeps",
+    "diagnostics": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/StorageManager.dia"
+  },
+  "/Users/lerp/Documents/projects/demos/QuickNote/Sources/QuickNote/ViewModels/PythonTerminalViewModel.swift": {
+    "dependencies": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/PythonTerminalViewModel.d",
+    "object": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/PythonTerminalViewModel.swift.o",
+    "swiftmodule": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/PythonTerminalViewModel~partial.swiftmodule",
+    "swift-dependencies": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/PythonTerminalViewModel.swiftdeps",
+    "diagnostics": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/PythonTerminalViewModel.dia"
+  },
+  "/Users/lerp/Documents/projects/demos/QuickNote/Sources/QuickNote/ViewModels/QuickNoteViewModel.swift": {
+    "dependencies": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/QuickNoteViewModel.d",
+    "object": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/QuickNoteViewModel.swift.o",
+    "swiftmodule": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/QuickNoteViewModel~partial.swiftmodule",
+    "swift-dependencies": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/QuickNoteViewModel.swiftdeps",
+    "diagnostics": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/QuickNoteViewModel.dia"
+  },
+  "/Users/lerp/Documents/projects/demos/QuickNote/Sources/QuickNote/ViewModels/TaskViewModel.swift": {
+    "dependencies": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/TaskViewModel.d",
+    "object": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/TaskViewModel.swift.o",
+    "swiftmodule": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/TaskViewModel~partial.swiftmodule",
+    "swift-dependencies": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/TaskViewModel.swiftdeps",
+    "diagnostics": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/TaskViewModel.dia"
+  },
+  "/Users/lerp/Documents/projects/demos/QuickNote/Sources/QuickNote/Views/AddItemView.swift": {
+    "dependencies": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/AddItemView.d",
+    "object": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/AddItemView.swift.o",
+    "swiftmodule": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/AddItemView~partial.swiftmodule",
+    "swift-dependencies": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/AddItemView.swiftdeps",
+    "diagnostics": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/AddItemView.dia"
+  },
+  "/Users/lerp/Documents/projects/demos/QuickNote/Sources/QuickNote/Views/ContentView.swift": {
+    "dependencies": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/ContentView.d",
+    "object": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/ContentView.swift.o",
+    "swiftmodule": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/ContentView~partial.swiftmodule",
+    "swift-dependencies": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/ContentView.swiftdeps",
+    "diagnostics": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/ContentView.dia"
+  },
+  "/Users/lerp/Documents/projects/demos/QuickNote/Sources/QuickNote/Views/ItemRowView.swift": {
+    "dependencies": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/ItemRowView.d",
+    "object": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/ItemRowView.swift.o",
+    "swiftmodule": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/ItemRowView~partial.swiftmodule",
+    "swift-dependencies": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/ItemRowView.swiftdeps",
+    "diagnostics": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/ItemRowView.dia"
+  },
+  "/Users/lerp/Documents/projects/demos/QuickNote/Sources/QuickNote/Views/MarkdownEditorView.swift": {
+    "dependencies": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/MarkdownEditorView.d",
+    "object": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/MarkdownEditorView.swift.o",
+    "swiftmodule": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/MarkdownEditorView~partial.swiftmodule",
+    "swift-dependencies": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/MarkdownEditorView.swiftdeps",
+    "diagnostics": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/MarkdownEditorView.dia"
+  },
+  "/Users/lerp/Documents/projects/demos/QuickNote/Sources/QuickNote/Views/MarkdownPreviewView.swift": {
+    "dependencies": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/MarkdownPreviewView.d",
+    "object": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/MarkdownPreviewView.swift.o",
+    "swiftmodule": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/MarkdownPreviewView~partial.swiftmodule",
+    "swift-dependencies": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/MarkdownPreviewView.swiftdeps",
+    "diagnostics": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/MarkdownPreviewView.dia"
+  },
+  "/Users/lerp/Documents/projects/demos/QuickNote/Sources/QuickNote/Views/PythonTerminalView.swift": {
+    "dependencies": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/PythonTerminalView.d",
+    "object": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/PythonTerminalView.swift.o",
+    "swiftmodule": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/PythonTerminalView~partial.swiftmodule",
+    "swift-dependencies": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/PythonTerminalView.swiftdeps",
+    "diagnostics": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/PythonTerminalView.dia"
+  },
+  "/Users/lerp/Documents/projects/demos/QuickNote/Sources/QuickNote/Views/TaskView.swift": {
+    "dependencies": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/TaskView.d",
+    "object": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/TaskView.swift.o",
+    "swiftmodule": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/TaskView~partial.swiftmodule",
+    "swift-dependencies": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/TaskView.swiftdeps",
+    "diagnostics": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/TaskView.dia"
+  },
+  "/Users/lerp/Documents/projects/demos/QuickNote/Sources/QuickNote/main.swift": {
+    "dependencies": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/main.d",
+    "object": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/main.swift.o",
+    "swiftmodule": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/main~partial.swiftmodule",
+    "swift-dependencies": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/main.swiftdeps",
+    "diagnostics": "/Users/lerp/Documents/projects/demos/QuickNote/.build/arm64-apple-macosx/debug/QuickNote.build/main.dia"
+  }
+}

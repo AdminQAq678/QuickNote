@@ -1,0 +1,17 @@
+/Users/lerp/Documents/projects/demos/QuickNote/Sources/QuickNote/AppDelegate.swift
+/Users/lerp/Documents/projects/demos/QuickNote/Sources/QuickNote/FloatingPanel.swift
+/Users/lerp/Documents/projects/demos/QuickNote/Sources/QuickNote/Models/QuickNoteItem.swift
+/Users/lerp/Documents/projects/demos/QuickNote/Sources/QuickNote/Models/TaskItem.swift
+/Users/lerp/Documents/projects/demos/QuickNote/Sources/QuickNote/Storage/AIService.swift
+/Users/lerp/Documents/projects/demos/QuickNote/Sources/QuickNote/Storage/StorageManager.swift
+/Users/lerp/Documents/projects/demos/QuickNote/Sources/QuickNote/ViewModels/PythonTerminalViewModel.swift
+/Users/lerp/Documents/projects/demos/QuickNote/Sources/QuickNote/ViewModels/QuickNoteViewModel.swift
+/Users/lerp/Documents/projects/demos/QuickNote/Sources/QuickNote/ViewModels/TaskViewModel.swift
+/Users/lerp/Documents/projects/demos/QuickNote/Sources/QuickNote/Views/AddItemView.swift
+/Users/lerp/Documents/projects/demos/QuickNote/Sources/QuickNote/Views/ContentView.swift
+/Users/lerp/Documents/projects/demos/QuickNote/Sources/QuickNote/Views/ItemRowView.swift
+/Users/lerp/Documents/projects/demos/QuickNote/Sources/QuickNote/Views/MarkdownEditorView.swift
+/Users/lerp/Documents/projects/demos/QuickNote/Sources/QuickNote/Views/MarkdownPreviewView.swift
+/Users/lerp/Documents/projects/demos/QuickNote/Sources/QuickNote/Views/PythonTerminalView.swift
+/Users/lerp/Documents/projects/demos/QuickNote/Sources/QuickNote/Views/TaskView.swift
+/Users/lerp/Documents/projects/demos/QuickNote/Sources/QuickNote/main.swift
